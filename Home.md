@@ -37,29 +37,43 @@ _Dependencies:_ Microsoft SQL Server
 * ID: FR2  
 **User registration**  
 _Description:_ The user will be able to create a new profile with a username and password. This information will be saved to the database.  
+_Rationale:_ necessary to separate users by their own account.  
 _Dependency: FR1_  
 * ID: FR3  
 **User Evaluation Quiz**  
-Description: Following registration the user will be prompted to answer a series of questions such as age, height, and weight. This will be used to calculate their BMR and BMI which will be used later in goal setting and graphing.  
+Description: Following registration the user will be prompted to answer a series of questions to get user age, height, weight, gender, and activity level. This will be used to calculate their BMR and BMI which will be used later in goal setting and graphing.  
+_Rationale:_ a simple way to get the required data on a new user to get them started with a more personalized account.  
 _Dependency: FR2_  
 * ID: FR4  
 **User log-in**  
 Description: The user can log in to an already created account using the same login information they chose during registration: username and password.  
+_Rationale:_ needed to authenticate one user from another.  
 _Dependency: FR2_  
 * ID: FR5  
 **User set goals**  
 Description: This allows the user to set custom goals to affect their calculated daily caloric intake. There will be three options for the user to choose from: maintain current weight, lose weight, and gain weight. The option will default to “maintain current weight” which users can change later in their profile page.  
+_Rationale:_ allows personalization for users to set weight goals.  
 _Dependency: FR3_  
 * ID: FR6  
 **User entered nutrition info**  
 Description: Users can enter their daily food intake to calculate their calories and macros. Users will view and search from the database of foods and select items to add to their daily intake. Users can categorize their food items based on meal: breakfast, lunch, dinner, snacks. This will be saved to the database.  
+_Rationale:_ main feature, users need to be able to track their food intake for the functionality of other features  
 _Dependency: FR1_  
 * ID: FR7  
 **User progress graphs**  
 Description: Graphs take the data entered by the user and generate a visual representation of that data. Data can be entered for specific dates and be displayed as time vs. calories or macros graphs. The graph can be filtered to display info from the current week and month, and also display the information from all time.  
+_Rationale:_ gives the user a visual representation of their entered data  
 _Dependency: FR5, FR6_  
-* Recipes  
-Description: Users will be able to sort from a list of criteria: calorie content, certain macros, dietary restrictions.They can also upload their own recipes using calorie and macro information from the database.  
+* ID: FR8  
+**Admin Authorization**  
+_Description:_ Admins will be hardcoded into the program and can maintain the cleanliness of the database. Admins can: delete food items if they are inaccurate/duplicates, delete recipes, add recipes, and promote a recipe to be displayed on the application’s homepage.  
+_Rationale:_ the application needs a way to be maintained and remove inaccuracies.  
+_Dependency:_ FR1  
+* ID: FR9  
+**Recipes**  
+_Description:_ Users can search through existing recipes that are prepopulated with nutritional information. These recipes will be pulled from an API. Users can add these recipes to their daily food intake. Users will be able to sort from a list of criteria: calorie content, macros, dietary restrictions. They can also create their own recipes using calorie and macro information from the database.  
+_Rationale:_ Users may have foods that repeat often in their daily intake. Allowing the user to create a recipe for foods like this will save the user time.  
+_Dependency:_ FR1  
 ### 3.3 Non-Functional Requirements
 Prioritization
 
