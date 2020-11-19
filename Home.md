@@ -61,13 +61,13 @@ _Rationale:_ main feature, users need to be able to track their food intake for 
 _Dependency: FR1_  
 * ID: FR7  
 **User progress graphs**  
-Description: Graphs take the data entered by the user and generate a visual representation of that data. Data can be entered for specific dates and be displayed as time vs. calories or macros graphs. The graph can be filtered to display info from the current week and month, and also display the information from all time.  
+Description: Graphs take the data entered by the user and generate a visual representation of that data. There shall be two different graphs that display the user's entered data. The daily macros graph shall display the recommended macro distribution ranges (as defined by the USDA) verses the user's actual macro intake. The weight graph shall display the user's entered weight over the time.  
 _Rationale:_ gives the user a visual representation of their entered data  
 _Dependency: FR5, FR6_  
 * ID: FR8  
 **Admin Authorization**  
-_Description:_ Admins will be hardcoded into the program and can maintain the cleanliness of the database. Admins can: delete food items if they are inaccurate/duplicates, delete recipes, add recipes, and promote a recipe to be displayed on the application’s homepage.  
-_Rationale:_ the application needs a way to be maintained and remove inaccuracies.  
+_Description:_ Admins will be hardcoded into the program and can maintain the cleanliness of the database. Admins can: delete/edit food items if they are inaccurate/duplicates, delete recipes, add recipes, and promote a recipe to be displayed on the application’s homepage.  
+_Rationale:_ the application needs a way to be maintained and remove inaccuracies. 
 _Dependency:_ FR1  
 * ID: FR9  
 **Recipes**  
