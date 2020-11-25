@@ -80,36 +80,16 @@ _FIXME_
 | Week Of | Back-End | Front-End|
 | --- | --- | --- |
 | 9/14 & 9/21 | Setup database class with functions for the front-end | Research GUI for C# |
-9/28
-Find a database host to have a remote connection from the front-end
-Connect to remote database inside C#
-10/5
-Harvest websites for food items and nutritional information
-Implement launcher and registration form
-10/5
-Add DB columns to calc and save BMR
-Implement evaluation quiz
-10/12
-Import and add food columns to DB
-Implement food entry form
-10/19
-Link user table to user_data table via SQL JOINs
-Implement user data entry
-10/26
-Build recipes using lists of item IDs
-Implement recipe form
-11/2
-Write query that plots progress
-Implement user graphs
-11/9
-Admin function to promote recipes
-Promote recipe data
-11/16
-Show fancy graphs based on dates
-Present image graphs
-11/23
-Switch to production database
-Perform unit tests  
+| 9/28 | Find a database host to have a remote connection from the front-end | Connect to remote database inside C# |
+| 10/5 | Harvest websites for food items and nutritional information | Implement launcher and registration form |
+| 10/5 | Add DB columns to calc and save BMR | Implement evaluation quiz |
+| 10/12 | Import and add food columns to DB | Implement food entry form |
+| 10/19 | Link user table to user_data table via SQL JOINs | Implement user data entry |
+| 10/26 | Build recipes using lists of item IDs | Implement recipe form |
+| 11/2  | Write query that plots progress | Implement user graphs |
+| 11/9 | Admin function to promote recipes | Promote recipe data |
+| 11/16 | Show fancy graphs based on dates | Present image graphs |
+| 11/23 |Switch to production database | Perform unit tests |
 
 ## 5. Diagrams  
 ### 5.1 Use Case Diagram:
