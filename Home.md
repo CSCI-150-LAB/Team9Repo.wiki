@@ -115,4 +115,5 @@ Switch to production database
 Perform unit tests  
 
 ## Diagrams  
+![Nutrition Tracker Use Case](https://user-images.githubusercontent.com/70241021/100170011-9a534100-2e79-11eb-8884-62c9934c64c0.jpeg)
 
