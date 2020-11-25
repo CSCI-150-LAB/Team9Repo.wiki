@@ -112,7 +112,7 @@ Show fancy graphs based on dates
 Present image graphs
 11/23
 Switch to production database
-Perform unit tests
+Perform unit tests  
 
-Diagrams
+##Diagrams  
 
