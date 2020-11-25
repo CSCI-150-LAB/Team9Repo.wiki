@@ -20,7 +20,7 @@ The client will be a downloaded application that communicates with the database 
 ### 2.3 The Database
 The database contains the user information that will allow users to authenticate with the program and to access the nutritional features in the application. The database will remember user entries for what the user ate that day and can later retrieve that information for calculations. The database will have all of the users information: BMR, BMI, height, weight, gender, age, and food allergies. These are used for displaying food items that meet the users needs, such as intake goals if the user is trying to gain/lose/maintain weight.  
 (add example tables of how data will be stored)  
-# Requirements
+## Requirements  
 ### 3.1 UI Requirements
 _Main Window:_ following download of the program a window must be displayed to the user for them to see a UI. This will be in the form of a Login/Create account page. Here the user can create a username and password which will be encrypted and saved to the database.
 Requires connection to the database to access and store account information
@@ -74,9 +74,9 @@ _Dependency:_ FR1
 _Description:_ Users can search through existing recipes that are prepopulated with nutritional information. These recipes will be pulled from an API. Users can add these recipes to their daily food intake. Users will be able to sort from a list of criteria: calorie content, macros, dietary restrictions. They can also create their own recipes using calorie and macro information from the database.  
 _Rationale:_ Users may have foods that repeat often in their daily intake. Allowing the user to create a recipe for foods like this will save the user time.  
 _Dependency:_ FR1  
-### 3.3 Non-Functional Requirements
-Prioritization
-
+### 3.3 Non-Functional Requirements  
+_FIXME_  
+## 4. Prioritization  
 Week Of
 Back-End
 Front-End
@@ -114,6 +114,7 @@ Present image graphs
 Switch to production database
 Perform unit tests  
 
-## Diagrams  
+## 5. Diagrams  
+### 5.1 Use Case Diagram:
 ![Nutrition Tracker Use Case](https://user-images.githubusercontent.com/70241021/100170011-9a534100-2e79-11eb-8884-62c9934c64c0.jpeg)
 
