@@ -114,5 +114,5 @@ Present image graphs
 Switch to production database
 Perform unit tests  
 
-##Diagrams  
-
+## Diagrams  
+![](file:///C:/Users/Evana/Downloads/Nutrition%20Tracker%20Use%20Case.jpeg)  
