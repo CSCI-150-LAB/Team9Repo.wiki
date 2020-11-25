@@ -77,12 +77,9 @@ _Dependency:_ FR1
 ### 3.3 Non-Functional Requirements  
 _FIXME_  
 ## 4. Prioritization  
-Week Of
-Back-End
-Front-End
-9/14 & 9/21
-Setup database class with functions for the front-end
-Research GUI for C#
+| Week Of | Back-End | Front-End|
+| --- | --- | --- |
+| 9/14 & 9/21 | Setup database class with functions for the front-end | Research GUI for C# |
 9/28
 Find a database host to have a remote connection from the front-end
 Connect to remote database inside C#
