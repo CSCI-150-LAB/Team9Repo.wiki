@@ -65,23 +65,23 @@ Description: Graphs take the data entered by the user and generate a visual repr
 _Rationale:_ gives the user a visual representation of their entered data  
 _Dependency: FR5, FR6_  
 * ID: FR8  
-**Admin Authorization**  
-_Description:_ Admins will be hardcoded into the program and can maintain the cleanliness of the database. Admins can: delete/edit food items if they are inaccurate/duplicates, delete recipes, add recipes, and promote a recipe to be displayed on the application’s homepage.  
+**Administrators**  
+_Description:_ Administrators will be embedded into the program to maintain the cleanliness of the database. Admins can: delete/edit food items if they are inaccurate/duplicates, delete recipes, add recipes, and promote a recipe to be displayed on the application's homepage.  
 _Rationale:_ the application needs a way to be maintained and remove inaccuracies. 
 _Dependency:_ FR1  
 * ID: FR9  
 **Recipes**  
-_Description:_ Users can search through existing recipes that are prepopulated with nutritional information. These recipes will be pulled from an API. Users can add these recipes to their daily food intake. Users will be able to sort from a list of criteria: calorie content, macros, dietary restrictions. They can also create their own recipes using calorie and macro information from the database.  
+_Description:_ Users can search through existing recipes that are populated with nutritional information. These recipes will be pulled from an API. Users can add these recipes to their daily food intake. Users will be able to sort from a list of criteria: calorie content, macros, dietary restrictions. They can also create their own recipes using calorie and macro information from the database.  
 _Rationale:_ Users may have foods that repeat often in their daily intake. Allowing the user to create a recipe for foods like this will save the user time.  
 _Dependency:_ FR1  
-### 3.3 Non-Functional Requirements  
-* ID: NFR1  
-**Authentication**  
-_Description:_ User must create a unique username during registration.  
-* ID: NFR2  
-**Security**  
-_Description:_ Passwords must be at least 8 characters long.   
-## 4. Prioritization  
+### 3.3 Non-functional Requirements  
+* ID: NFR1
+**Authentication**
+_Description:_ User must create a unique username during registration.
+* ID: NFR2
+**Security**
+_Description:_ Passwords must be at least 8 characters long.
+## 4. Prioritization
 | Week Of | Back-End | Front-End |
 | --- | --- | --- |
 | 9/14 & 9/21 | Setup database class with functions for the front-end | Research GUI for C# |
