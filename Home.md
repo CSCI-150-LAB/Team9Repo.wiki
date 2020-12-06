@@ -92,8 +92,8 @@ _FIXME_
 | 11/23 |Switch to production database | Perform unit tests |
 
 ## 5. Diagrams  
-### 5.1 Use Case Diagram:
-![Nutrition Tracker Use Case (1)](https://user-images.githubusercontent.com/70241021/101215868-62938880-3633-11eb-9c62-37d02020a570.jpeg)  
+### 5.1 Use Case Diagram:  
+![Nutrition Tracker Use Case](https://user-images.githubusercontent.com/70241021/101270001-6c97b300-3729-11eb-8c51-d18415c3ce82.png)
 ### 5.2 Class Diagram:  
 ![Nutrition Tracker Class Diagram](https://user-images.githubusercontent.com/70241021/100847217-5e4d4c80-3434-11eb-8eb7-525aa2319263.png)  
 ### 5.3 Sequence Diagrams
