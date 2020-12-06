@@ -107,5 +107,5 @@ Recipes:
 ![recipe](https://user-images.githubusercontent.com/60717466/101269648-fcd3f900-3725-11eb-85e2-b3abf0a880ce.png)
 Set Goals:
 ![set goals](https://user-images.githubusercontent.com/60717466/101269652-06f5f780-3726-11eb-91b7-7135e4b8ef07.png)
-Admin:
+Admin Registration:
 ![admin](https://user-images.githubusercontent.com/60717466/101269660-18d79a80-3726-11eb-8ed8-668121f5d6e0.png)
