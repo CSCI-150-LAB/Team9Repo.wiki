@@ -40,7 +40,7 @@ _Description:_ The user will be able to create a new profile with a username and
 _Rationale:_ necessary to separate users by their own account.  
 _Dependency: FR1_  
 * ID: FR3  
-**User Evaluation Quiz**  
+**User evaluation quiz**  
 Description: Following registration the user will be prompted to answer a series of questions to get user age, height, weight, gender, and activity level. This will be used to calculate their BMR and BMI which will be used later in goal setting and graphing.  
 _Rationale:_ a simple way to get the required data on a new user to get them started with a more personalized account.  
 _Dependency: FR2_  
@@ -75,12 +75,12 @@ _Description:_ Users can search through existing recipes that are populated with
 _Rationale:_ Users may have foods that repeat often in their daily intake. Allowing the user to create a recipe for foods like this will save the user time.  
 _Dependency:_ FR1  
 ### 3.3 Non-functional Requirements  
-* ID: NFR1
-**Authentication**
-_Description:_ User must create a unique username during registration.
-* ID: NFR2
-**Security**
-_Description:_ Passwords must be at least 8 characters long.
+* ID: NFR1  
+**Authentication**  
+_Description:_ User must create a unique username during registration.  
+* ID: NFR2  
+**Security**  
+_Description:_ Passwords must be at least 8 characters long.  
 ## 4. Prioritization
 | Week Of | Back-End | Front-End |
 | --- | --- | --- |
