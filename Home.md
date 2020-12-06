@@ -75,7 +75,12 @@ _Description:_ Users can search through existing recipes that are prepopulated w
 _Rationale:_ Users may have foods that repeat often in their daily intake. Allowing the user to create a recipe for foods like this will save the user time.  
 _Dependency:_ FR1  
 ### 3.3 Non-Functional Requirements  
-_FIXME_  
+* ID: NFR1  
+**Authentication**  
+_Description:_ User must create a unique username during registration.  
+* ID: NFR2  
+**Security**  
+_Description:_ Passwords must be at least 8 characters long.   
 ## 4. Prioritization  
 | Week Of | Back-End | Front-End |
 | --- | --- | --- |
