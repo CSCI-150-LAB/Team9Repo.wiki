@@ -93,7 +93,7 @@ _FIXME_
 
 ## 5. Diagrams  
 ### 5.1 Use Case Diagram:  
-![Nutrition Tracker Use Case](https://user-images.githubusercontent.com/70241021/101270001-6c97b300-3729-11eb-8c51-d18415c3ce82.png)
+![Nutrition Tracker Use Case (1)](https://user-images.githubusercontent.com/70241021/101270035-c8623c00-3729-11eb-8ad2-307d3128215a.png)
 ### 5.2 Class Diagram:  
 ![Nutrition Tracker Class Diagram](https://user-images.githubusercontent.com/70241021/100847217-5e4d4c80-3434-11eb-8eb7-525aa2319263.png)  
 ### 5.3 Sequence Diagrams
