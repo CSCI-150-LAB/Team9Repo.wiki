@@ -96,4 +96,16 @@ _FIXME_
 ![Nutrition Tracker Use Case (1)](https://user-images.githubusercontent.com/70241021/101215868-62938880-3633-11eb-9c62-37d02020a570.jpeg)  
 ### 5.2 Class Diagram:  
 ![Nutrition Tracker Class Diagram](https://user-images.githubusercontent.com/70241021/100847217-5e4d4c80-3434-11eb-8eb7-525aa2319263.png)  
-
+### 5.3 Sequence Diagrams
+Registration:
+![register](https://user-images.githubusercontent.com/60717466/101269633-c39b8900-3725-11eb-9cb9-563ed508c4ac.png)
+Evaluation Quiz:
+![image](https://user-images.githubusercontent.com/60717466/101269616-94851780-3725-11eb-99b6-152dcfab28df.png)
+Login:
+![login](https://user-images.githubusercontent.com/60717466/101269641-e88ffc00-3725-11eb-878d-1bb92d9d41fc.png)
+Recipes:
+![recipe](https://user-images.githubusercontent.com/60717466/101269648-fcd3f900-3725-11eb-85e2-b3abf0a880ce.png)
+Set Goals:
+![set goals](https://user-images.githubusercontent.com/60717466/101269652-06f5f780-3726-11eb-91b7-7135e4b8ef07.png)
+Admin:
+![admin](https://user-images.githubusercontent.com/60717466/101269660-18d79a80-3726-11eb-8ed8-668121f5d6e0.png)
